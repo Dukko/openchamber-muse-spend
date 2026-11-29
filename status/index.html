@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Muse</title>
+    <style>
+      :root { color-scheme: light dark; }
+      html, body { margin: 0; height: 100%; }
+      body {
+        background: transparent;
+        color: var(--oc-fg, #111);
+        font-family: var(--oc-font, ui-sans-serif, system-ui, sans-serif);
+        font-size: 12px;
+        -webkit-font-smoothing: antialiased;
+      }
+      #root { padding: 8px 12px 10px; box-sizing: border-box; }
+      .row1 { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+      .name { font-weight: 600; }
+      .today { font-size: 13px; font-weight: 600; font-variant-numeric: tabular-nums; }
+      .row2 {
+        margin-top: 2px; display: flex; justify-content: space-between; gap: 8px;
+        font-size: 11px; color: var(--oc-muted, #777); font-variant-numeric: tabular-nums;
+      }
+      .bar { margin-top: 7px; height: 5px; border-radius: 999px; background: var(--oc-muted-surface, rgba(0,0,0,0.07)); overflow: hidden; }
+      .fill { height: 100%; border-radius: 999px; background: var(--oc-primary, #6d5efc); transition: width 0.25s ease; }
+      .fill.warning { background: var(--oc-warning, #d19a00); }
+      .empty { color: var(--oc-muted, #777); font-size: 11.5px; line-height: 1.5; }
+      .mono { font-family: var(--oc-mono, ui-monospace, monospace); }
+    </style>
+  </head>
+  <body>
+    <div id="root"><div class="empty">Reading Muse spend…</div></div>
+    <script src="main.js"></script>
+  </body>
+</html>

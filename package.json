@@ -1,0 +1,60 @@
+{
+  "name": "openchamber-muse-spend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Muse model spend and plan limits in OpenChamber, read from an AI Usage Tracker database.",
+  "license": "MIT",
+  "author": "Duccio Mondanelli",
+  "homepage": "https://github.com/Dukko/openchamber-muse-spend#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dukko/openchamber-muse-spend.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Dukko/openchamber-muse-spend/issues"
+  },
+  "keywords": [
+    "openchamber",
+    "openchamber-extension",
+    "muse",
+    "usage",
+    "spend"
+  ],
+  "openchamber": {
+    "apiVersion": 1,
+    "engines": {
+      "openchamber": ">=2.8.0"
+    },
+    "id": "muse-spend",
+    "name": "Muse Spend",
+    "icon": "icon.svg",
+    "contributes": {
+      "panel": {
+        "entry": "panel/index.html",
+        "mobile": true
+      },
+      "statusSection": {
+        "entry": "status/index.html",
+        "title": "Muse",
+        "height": 92
+      },
+      "service": {
+        "entry": "service/main.js",
+        "runtime": "host"
+      }
+    }
+  },
+  "scripts": {
+    "build": "bun run scripts/build.ts",
+    "typecheck": "tsc --noEmit",
+    "check": "bunx openchamber-guest-check"
+  },
+  "dependencies": {
+    "@openchamber/sdk": "2.8.1"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.4.2",
+    "typescript": "^5.9.2"
+  }
+}
