@@ -1,5 +1,7 @@
 # Muse Spend for OpenChamber
 
+[![CI](https://github.com/Dukko/openchamber-muse-spend/actions/workflows/ci.yml/badge.svg)](https://github.com/Dukko/openchamber-muse-spend/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/Dukko/openchamber-muse-spend)](https://github.com/Dukko/openchamber-muse-spend/releases)
+
 A rail panel and Work Status section for what your Muse models cost and how much of your Muse plan is left, read from your
 [AI Usage Tracker](https://github.com/Dukko/ai-usage-tracker) database on the same machine.
 
